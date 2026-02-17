@@ -56,10 +56,10 @@ docker compose up -d
 3️⃣ Acceder desde el navegador:
 
 Aplicación CRUD:  
-http://localhost:8080  
+http://localhost:8082
 
 phpMyAdmin:  
-http://localhost:8081  
+http://localhost:8081
 
 ### 🔐 Credenciales phpMyAdmin
 
